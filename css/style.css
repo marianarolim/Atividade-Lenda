@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playwrite+CU+Guides&family=Playwrite+NZ+Basic+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playwrite+CU+Guides&family=Playwrite+NZ+Basic+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+CU+Guides&family=Playwrite+NZ+Basic+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  max-width: 1200px;
+  margin: 0 auto;
+align-items: center;
+}
+
+.header{
+background: linear-gradient(
+    180deg,
+    #DCC7AE 0%,
+    #CBB59B 50%,
+    #B89F83 100%
+  );
+}
+.logo-header{
+    font-size: 20px;
+}
+
+.navBar{
+  display: grid;
+  grid-template-columns: repeat(5, 120px);
+  align-items: center;
+  column-gap: 20px;
+  text-align: center;
+  width: 500px;
+  font-family: "Baskervville";
+    
+}
+.navBar a{
+  color: black;
+}
+
+.titulo{
+  display: flex;
+  max-width: 1200px;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  margin: 0 auto;
+  font-family: "Bodoni Moda";
+  border: 0.3px solid gray;
+  border-top: none;
+  padding: 10px 20px;
+
+}
+
+.fundo-titulo{
+background-color: #CBB59B;
+  color: #2C2622;
+
+}
+
+.conteudo{
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 4fr;
+  margin: 0 auto;
+  gap: 50px;
+  height: 600px;
+  align-items: center;
+}
+
+.objetivo{
+     background-color: #CBB59B;
+
+}
+
+.img-objetivo{
+    width: 400px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.objetivo-text{
+  background-color: rgba(195, 195, 195, 0.078);
+  border-radius: 15px;
+  padding: 5px 30px;
+  text-align: center;
+  border: 0.5px solid rgba(0, 0, 0, 0.211);
+  font-family: "Crimson Text";
+  width: 500px;
+  grid-column: 3;
+  color: #2C2622;
+  font-size: 19px;  
+}
+
+.conteudo-historia{
+  display: grid;
+  grid-template-columns: 2fr 1fr 4fr;
+  align-items: center;
+  height: 600px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 60px;
+  
+}
+.historiografia {
+  background-color: #DCC7AE;
+}
+
+.img-historiografia{
+    width: 400px;
+    height: 400px;
+    border-radius: 10px;
+    grid-column: 1/2;
+}
+.historiografia-text{
+    background-color: rgba(195, 195, 195, 0.078);
+  border-radius: 15px;
+  padding: 5px 30px;
+  text-align: center;
+  border: 0.5px solid rgba(0, 0, 0, 0.211);
+  font-family: "Crimson Text";
+  width: 500px;
+  grid-column: 3;
+  color: #2C2622;
+  font-size: 19px;  
+}
+
+.conteudo-indumetria{
+ display: grid;
+  grid-template-columns: 2fr 1fr 4fr;
+  align-items: center;
+  height: 600px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 60px;
+}
+
+.indumentaria{
+       background-color: #CBB59B;
+}
+
+.img-indumentaria{
+  width: 400px;
+  height: 300px;
+  border-radius: 10px;
+  grid-column: 1/2;
+}
+.indumentaria-text{
+     background-color: rgba(195, 195, 195, 0.078);
+  border-radius: 15px;
+  padding: 5px 30px;
+  text-align: center;
+  border: 0.5px solid rgba(0, 0, 0, 0.211);
+  font-family: "Crimson Text";
+  width: 500px;
+  grid-column: 3/4;
+  color: #2C2622;
+  font-size: 18px; 
+   gap: 60px;
+   margin-top: 15px;
+}
+
+.conteudo-fuga{
+  display: grid;
+  grid-template-columns: 2fr 2fr 4fr;
+  grid-template-rows: 300px 10px 1fr;
+  align-items: center;
+  height: 600px;
+  margin: 0 auto;
+ max-width: 1200px;
+ 
+}
+
+.fuga{
+   background-color: #DCC7AE;
+}
+  .img-fuga{
+    width: 400px;
+    height: 250px;
+    border-radius: 15px;
+    grid-column: 1/2;
+    grid-row: 1/2;
+   
+  }
+
+    .img-fuga2{
+      grid-row: 2/4;
+      grid-column: 1/2;
+      width: 400px;
+      height: 250px;
+      border-radius: 15px;
+      margin-top: 30px;
+    }
+
+.fuga-text{
+  background-color: rgba(195, 195, 195, 0.078);
+  border-radius: 15px;
+  padding: 5px 30px;
+  text-align: center;
+  border: 0.5px solid rgba(0, 0, 0, 0.211);
+  font-family: "Crimson Text";
+  width: 500px;
+  grid-column: 3/4;
+  grid-row: 1/-1;
+  color: #2C2622;
+  font-size: 19px; 
+   gap: 60px;
+}
+
+.conclusao{
+  background-color: #CBB59B;
+  padding: 100px 0;
+}
+
+.conteudo-conclusao{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.conclusao-text{
+  background-color: rgba(195, 195, 195, 0.078);
+  border-radius: 30px;
+  padding: 5px 30px;
+  text-align: center;
+  border: 0.5px solid rgba(0, 0, 0, 0.211);
+  font-family: "Crimson Text";
+  max-width: 600px; 
+  width: 100%;
+  color: #2C2622;
+  font-size: 20px; 
+
+}
+
+
+.footer{
+  background-color: #B89F83;
+}
+
+.container-footer{
+  display: flex;
+  justify-content: space-around;
+  height: 230px;
+  font-family: "Crimson Text";
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.fonte{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 450px;
+  padding: 50px;
+}
+
+.fonte ul{
+  list-style: none;
+
+}
+
+
+.fonte a{
+  color: black;
+
+}
+
+
+.fonte-img{
+  grid-column-start: 2;
+  grid-column-end: 3;
+}
+
+
+.logo-footer{
+  padding: 50px;
+  font-size: 50px;
+  
+}
+
+
